@@ -1,0 +1,7 @@
+# Competitor Price Tracker — Sample URLs
+# One URL per line. Lines starting with # are ignored.
+# Copy this file to urls.txt and replace with your actual competitor URLs.
+
+https://stripe.com/pricing
+https://vercel.com/pricing
+https://render.com/pricing

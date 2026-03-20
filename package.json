@@ -1,0 +1,16 @@
+{
+  "name": "competitor-price-tracker",
+  "version": "1.0.0",
+  "description": "Track competitor pricing pages with automated screenshots and diff reports — powered by SnapAPI",
+  "main": "tracker.js",
+  "scripts": {
+    "capture": "node tracker.js",
+    "report": "node tracker.js --report"
+  },
+  "dependencies": {
+    "snapapi-sdk": "^1.4.0"
+  },
+  "engines": { "node": ">=18.0.0" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/Boehner/competitor-price-tracker" }
+}
